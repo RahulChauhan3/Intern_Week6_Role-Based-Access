@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="PostPilot — a thoughtfully engineered publishing workspace.">
+  <title>PostPilot — Ideas in motion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="/"><span class="brand-mark">P</span><span>postpilot<span class="brand-dot">.</span></span></a>
+      <nav><a href="#discover">Discover</a><a href="#about">About</a></nav>
+      <div class="account" id="account"></div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="eyebrow"><span class="pulse"></span> THE INDEPENDENT PUBLISHING SPACE</div>
+        <h1>Ideas worth<br><span>passing on.</span></h1>
+        <p class="hero-copy">A considered collection of perspectives, practical lessons, and stories from people building what comes next.</p>
+        <a class="hero-link" href="#discover">Explore the journal <span>↗</span></a>
+        <div class="hero-art" aria-hidden="true"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="art-card"><span>FIELD NOTES / 06</span><b>Make room<br>for better<br>questions.</b><i>PP — 2026</i></div></div>
+      </section>
+      <section class="discover" id="discover">
+        <div class="section-head"><div><div class="eyebrow muted">THE LATEST THINKING</div><h2>Fresh perspectives<span>.</span></h2></div><span class="section-note">Curated for curious minds</span></div>
+        <div class="toolbar">
+          <label class="searchbox"><span>⌕</span><input id="search" type="search" placeholder="Search stories, ideas, topics…" maxlength="100"><kbd>↵</kbd></label>
+          <select id="category" aria-label="Filter by category"><option value="All">All topics</option><option>Engineering</option><option>Design</option><option>Product</option><option>Career</option><option>Technology</option><option>General</option></select>
+          <select id="sort" aria-label="Sort posts"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option></select>
+        </div>
+        <div id="status" class="status" role="status">Loading stories…</div>
+        <div id="posts" class="post-grid"></div>
+        <div class="pagination"><span id="page-info"> </span><div><button id="prev" class="page-btn" disabled>← Previous</button><button id="next" class="page-btn" disabled>Next →</button></div></div>
+      </section>
+      <section class="about" id="about"><div><div class="eyebrow">BUILT FOR THE LONG READ</div><h2>Good ideas deserve<br>a thoughtful home.</h2></div><p>PostPilot is a full-stack publishing demo focused on useful discovery, responsible media handling, and clear access boundaries. Read, write, and share with confidence.</p></section>
+    </main>
+    <footer><a class="brand footer-brand" href="/"><span class="brand-mark">P</span><span>postpilot<span class="brand-dot">.</span></span></a><span>Designed for ideas in motion. © 2026 PostPilot.</span></footer>
+  </div>
+  <dialog id="auth-dialog"><form method="dialog" class="dialog-close"><button aria-label="Close">×</button></form><div id="auth-content"></div></dialog>
+  <dialog id="post-dialog"><form method="dialog" class="dialog-close"><button aria-label="Close">×</button></form><div id="post-content"></div></dialog>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body></html>

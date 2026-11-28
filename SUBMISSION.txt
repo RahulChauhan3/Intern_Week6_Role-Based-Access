@@ -1,0 +1,7 @@
+Task: Week 6 — Role-Based Access
+Intern ID: SDM/C/13
+GitHub repository description (< 50 words): JWT authentication with user/admin roles, protected client admin route, server-side authorization middleware and ownership-aware post management.
+Commit message (< 50 words): feat: implement user and admin role-based access control
+
+ZIP includes complete source, configuration template, README, and representative UI/output previews.
+Runtime verification requires your MongoDB and Cloudinary credentials.
